@@ -6,6 +6,8 @@
 
 **A familiar desktop. A new direction.**
 
+https://calide.vercel.app/
+
 An independent, open-source Linux desktop ecosystem rooted in GNOME and inspired by COSMIC.
 
 </div>
